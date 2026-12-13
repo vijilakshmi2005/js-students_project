@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students</title>
+    <style>
+          body{
+        margin: 0;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1t7JsRHRqTybJYe2ZccyDIA1Gi1v50ZwmhdqU-tXChQ&s=10");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+
+       /*     display: flex;*/
+           
+            width:  100%;
+
+        }
+        table{
+            text-align: center;
+            font-size: 20px;
+            width: 850px;
+            height: 400px;
+            margin: 10px 100px;
+            background-color: rgb(245, 161, 161);
+        }
+        th{
+            background-color: blue;
+            border-color: blue;
+            border-radius: 3px;
+            color: white;
+        }
+  td,th{
+            padding: 10px;
+        }
+         #print{
+            font-size: 20px;
+            background-color: blue;
+            border-radius: 3px;
+        }
+         #btn1 {
+            font-size: 20px;
+            background-color: blue;
+            border-radius: 3px;
+            
+        }
+          label{
+            text-align:  center;
+            font-size: 20px;
+            margin: 10px 280px;
+        }
+        input{
+            width: 200px;
+            height: 20px;
+            margin: 10px -180px;
+        }
+        select{
+            width: 100px;
+            height: 25px;
+            background-color: burlywood;
+        }
+          div h3{
+            font-size: 20px;
+            width: 200px;
+            height: 40px;
+            text-align: center;
+            padding: 50px;
+            display: inline-block;
+            border-radius: 16px 16px;
+            
+        }
+
+        .heading1{
+            background-color: green;
+        }
+         .heading2{
+            background-color: rgb(226, 37, 31);
+        }
+        .heading3{
+        background-color: chocolate;
+      }
+      h3:hover{
+        background-color: blueviolet;
+      }
+      
+
+    </style>
+
+</head>
+<body>
+    <label>select Date:</label><input type="date">
+    <table border="1" Id="StudentTable">
+        <thead>
+            <tr>
+                 <th>Roll No</th>
+                <th>Student Id</th>
+                 <th>Name</th>
+                  <th>Class</th>
+                <th>Section</th>
+                <th>Attendance status &nbsp; &nbsp;</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td>901</td>
+                <td>Ram</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                        
+                    </td>
+             </tr>
+             <tr>
+                <td>02</td>
+                <td>902</td>
+                <td>Priya</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                         
+                    </td>
+             </tr>
+             <tr>
+                <td>03</td>
+                <td>903</td>
+                <td>Kumar</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                        
+                    </td>
+             </tr>
+             <tr>
+                <td>04</td>
+                <td>904</td>
+                <td>Iniyan</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                        
+                    </td>
+             </tr>
+             <tr>
+                <td>05</td>
+                <td>905</td>
+                <td>Arun</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                        
+                    </td>
+             </tr>
+             <tr>
+                <td>06</td>
+                <td>906</td>
+                <td>Ajay</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                        
+                    </td>
+             </tr>
+             <tr>
+                <td>07</td>
+                <td>907</td>
+                <td>Hema</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                        
+                    </td>
+             </tr>
+             <tr>
+                <td>08</td>
+                <td>908</td>
+                <td>Lakshmi</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                        
+                    </td>
+             </tr>
+             <tr>
+                <td>09</td>
+                <td>909</td>
+                <td>Valli</td>
+                 <td>9th</td>
+                <td>A</td>
+                 <td>
+                        <select class="attendance" onchange="calculateAttendance()">
+                            <option value="">select</option>
+                            <option value="Present">Present</option>
+                            <option value="Absent">Absent</option>
+                        </select>
+                        
+                    </td>
+             </tr>
+            
+        </thead>
+        <tbody Id="StudentTable"></tbody>
+    </table>
+     <button id="print" onclick ="window.print()">Print</button>
+         <button id="btn1" onclick function()><a>Add</a></button> 
+         <div>
+           <h3 class="heading1"> Present  <span id="present">0</span></h3> 
+        <h3 class="heading2"> Absent  <span id="absent">0</span></h3>  
+       <h3 class="heading3">  Attendance   <span id="Attendance">0%</span></h3> 
+ </div>
+
+     <script >
+  /*    document.getElementById("btn1").addEventListener("click",()=>
+ {
+    window.location.href="add.html";});*/
+   document.getElementById("btn1").onclick=
+   function(){
+    window.location.href="add.html";
+   };
+
+    function calculateAttendance(){
+                let selects=document.querySelectorAll(".attendance");
+                let present=""; let absent="";
+                selects.forEach(function(item){
+                    if(item.value==="Present"){
+                        present++;
+                        document.getElementById("present").innerHTML=present;
+                    }if (item.value==="Absent")
+                     {
+                        absent++;
+                         document.getElementById("absent").innerHTML=absent;
+                    } 
+                });
+                let total=selects.length;
+                let percentage=(present/total)*100;
+                document.getElementById("Attendance").innerHTML=percentage.toFixed(2)+"%";
+            }
+
+
+               
+     
+    </script>
+
+</body>
+</html>

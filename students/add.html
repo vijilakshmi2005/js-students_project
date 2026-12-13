@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add</title>
+    <style>
+        .addform{
+        
+     max-width: 900px;
+        margin: 20px auto;
+        padding: 15px;
+        background-color: rgb(98, 157, 196);
+        
+    }
+   .addform label{
+        display:block;
+       margin-top: 10px;
+        font-size: 18px;
+    }
+    .left{
+        
+        margin: 10px 40px;
+
+    }
+    .right{
+        flex: 1;
+        margin: -500px 450px;
+        margin-bottom: 30px;
+    }
+ .addform input,
+ .addform select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    width: 300px;
+ }
+ .submit{
+    font-size: 20px;
+    background-color: green;
+    border-radius: 8px;
+ }
+ .reset{
+    font-size: 20px;
+    background-color: red;
+    border-radius: 8px;
+ }
+    </style>
+</head>
+<body>
+   
+    <form class="addform" onsubmit="formSubmitdata()">
+        <div class="left">
+        <label >Student ID:</label><input id="StudentID" type="text" name="SudentId" placeholder="Enter Your Id">
+        <label >Student Name:</label><input id="StudentName" type="text" placeholder="Enter your Name">
+        <label>Roll Number:</label><input type="text" id="RollNumber" placeholder="Enter your RollNo.">
+        <label >Class:</label><input type="text" id="Class" placeholder="Enter your class">
+        <label >Section:</label><input type="text" id="Section" placeholder="Enter your section"><br><br>
+        <label for="Gender">Gender:</label>
+        <select  id="Gender"><option>Female:</option>
+            <option>Male:</option>
+            <option>Others:</option>
+        </select><br><br></div>
+       <div class="right"> 
+        <label >Date&nbsp;Of&nbsp;Birth:</label><input type="date" id="DoB" placeholder="Enter your DoB"><br><br>
+        <label >Parent/Guardian Name:</label><input type="text"  id="ParentGuardianName"  placeholder="Enter Parent of Guardian Name"><br><br>
+        <label >Phone No.:</label><input type="number" id="PhoneNo" placeholder="Enter Phone No."><br><br>
+        <label >Email:</label><input type="email" id="Email"  placeholder="Enter Email Id"><br><br>
+        <label >Address:</label><input type="text" id="Address"  placeholder="Enter Your Address"><br><br>
+  <pre>       <button type="submit"  class="submit" onclick="saveStudents()">Submit</button>          <button type="reset" class="reset">Reset</button></pre> 
+   </div>
+    </form>
+     <script > 
+    function formSubmitdata(){
+     
+    let Students={StudentID:"",StudentName:"",RollNumber:"", Class:"",Section:"",Gender:"",
+    DoB:"",ParentGuardianName:"",PhoneNo:"",Email:"",Address:""
+    };
+   
+    Students.StudentID="";
+     document.getElementById("StudentID").value;
+     Students.StudentName="";
+        document.getElementById("StudentName").value;
+      Students.RollNumber="";
+       document.getElementById("RollNumber").value;
+       Students.Class="";
+        document.getElementById("Class").value;
+        Students.Section="";
+         document.getElementById("Section").value;
+         Students.Gender="";
+          document.getElementById("Gender").value;
+          Students.DoB="";
+           document.getElementById("DoB").value;
+           Students.ParentGuardianName="";
+            document.getElementById("ParentGuardianName").value;
+            Students.PhoneNo="";
+             document.getElementById("PhoneNo").value;
+             Students.Email="";
+              document.getElementById("Email").value;
+            Students.Address="";
+             document.getElementById("Address").value;
+             console.log("form values collected successfully:",Students);
+             localStorage.setItem("studentData",JSON.stringify(Students));
+             console.log("Data successfully save to localstorage!");
+            
+         
+}
+
+             function saveStudents(){
+                let SaveStudents={
+                    StudentID:
+                    document.getElementById("StudentID").value,
+                    StudentName:
+                    document.getElementById("StudentName").value,
+                    RollNumber:
+                     document.getElementById("RollNumber").value,
+                     Class:
+                      document.getElementById("Class").value,
+                      Section:
+                       document.getElementById("Section").value,
+                     Gender:
+                     document.getElementById("Gender").value,
+                     DoB:
+                      document.getElementById("DoB").value,
+                      ParentGuardianName:
+                       document.getElementById("ParentGuardianName").value,
+                       PhoneNo:
+                         document.getElementById("PhoneNo").value,
+                         Email:
+                         document.getElementById("Email").value,
+                         Address:
+                         document.getElementById("Address").value
+                };
+               console.log(SaveStudents);
+               localStorage.setItem("students","SaveStudents");
+               const savedValue=localStorage.getItem("SaveStudents");
+               console.log(SaveStudents);
+
+               window.alert("Students data successfully saved");
+                 };
+
+         const rawData=localStorage.getItem("saveStudents")
+          if(rawData){
+            const allStudentsData=JSON.parse(rawData);
+            console.table(allStudentsData);
+          }else{
+            console.log("Storage is empty!")
+          }
+              
+                
+            
+             
+               
+  
+    </script>
+</body>
