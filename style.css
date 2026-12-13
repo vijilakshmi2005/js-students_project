@@ -1,0 +1,64 @@
+
+/*Dasboard designs*/
+
+.modules{
+    list-style-type: none;
+     width: 250px;
+    height: 550px;
+   margin: 0;
+   padding: 15px;
+    overflow: hidden;
+    background-color: blue;
+    font-size: 20px;
+  
+
+}
+
+/*topic-students attendance System*/
+.topic{
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+    margin:10px 20px;
+}
+
+    li a{  
+   display: block;
+    padding: 30px 20px ;
+    text-decoration: none;
+}
+a{
+    text-align: center;
+    padding: 10px 15px;
+    color: white;
+    }
+
+   li :hover{
+        
+        background-color:chocolate ;
+    }
+
+    /*Add Students*/
+   .addform{
+        
+     max-width: 500px;
+        margin: 20px auto;
+        padding: 10px;
+        background-color: blue;
+        
+    }
+   .addform label{
+        display: block;
+       margin-top: 15px;
+        font-size: 20px;
+    }
+ .addform input,
+ .addform select{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+ }
+
+    
